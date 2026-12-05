@@ -1,213 +1,33 @@
-
-
-/* =========================
-   GENERAL WEBSITE STYLING
-========================= */
-
-body {
-    background-color: #fff8f5;
-    color: #59434c;
-    font-family: Georgia, serif;
-    margin: 0;
-    padding: 0;
-    line-height: 1.6;
+body{
+    display: flex;
+    background-color: palevioletred;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    flex-direction: column; 
 }
 
-/* =========================
-   HEADER
-========================= */
-
-header {
-    background-color: #f4dce4;
-    text-align: center;
-    padding: 35px 20px;
-    border-bottom: 3px solid #e8c2d0;
-}
-
-header h1 {
-    color: #80566a;
-    font-size: 34px;
-    margin-bottom: 10px;
-}
-
-header p {
-    color: #765966;
-    font-size: 16px;
-    max-width: 700px;
-    margin: auto;
-}
-
-/* =========================
-   NAVIGATION BAR
-========================= */
-
-nav {
-    background-color: #eacbd6;
-    text-align: center;
-    padding: 15px;
-}
-
-nav a {
-    color: #704b5c;
-    text-decoration: none;
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-weight: bold;
-    margin: 0 18px;
+
+}
+p{
+    font-size: 12px;
+}
+
+.styleForSubheadings{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 16px;
+    color:#8a3dba;
 }
 
-nav a:hover {
-    color: #b56f8b;
-    text-decoration: underline;
+#makingTheTop{
+    color: rgb(180, 98, 200);
 }
 
-/* =========================
-   MAIN CONTENT
-========================= */
+li{
+      width: 100px;
+      height: 30px;
+      padding: 20px;
+      margin: 10px;
 
-main {
-    max-width: 900px;
-    margin: 35px auto;
-    padding: 20px;
-}
-
-main h2 {
-    color: #98677c;
-    text-align: center;
-    font-size: 27px;
-}
-
-main h3 {
-    color: #98677c;
-    margin-top: 30px;
-}
-
-main p {
-    font-size: 16px;
-}
-
-/* =========================
-   SECTIONS
-========================= */
-
-section {
-    background-color: #ffffff;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 15px;
-    box-shadow: 0 3px 10px rgba(120, 80, 100, 0.10);
-}
-
-/* =========================
-   IMAGES
-========================= */
-
-img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    margin: 25px auto;
-    border-radius: 12px;
-}
-
-/* =========================
-   ORDERED LIST
-========================= */
-
-ol {
-    background-color: #fff0f4;
-    padding: 25px 25px 25px 50px;
-    border-radius: 12px;
-    max-width: 500px;
-    margin: 20px auto;
-}
-
-ol li {
-    padding: 6px;
-    font-size: 17px;
-}
-
-/* =========================
-   REVIEW FORM
-========================= */
-
-#rating-form {
-    background-color: #fff0f4;
-    padding: 25px;
-    border-radius: 15px;
-    max-width: 600px;
-    margin: 25px auto;
-    box-shadow: 0 3px 10px rgba(120, 80, 100, 0.10);
-}
-
-/* Each form field */
-#rating-form div {
-    margin-bottom: 18px;
-}
-
-/* Form labels */
-#rating-form label {
-    display: block;
-    margin-bottom: 7px;
-    font-weight: bold;
-    color: #80566a;
-}
-
-/* Text inputs and comment box */
-#rating-form input,
-#rating-form textarea {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #ddb5c4;
-    border-radius: 8px;
-    box-sizing: border-box;
-    font-family: Georgia, serif;
-    font-size: 14px;
-    background-color: #fffdfd;
-}
-
-#rating-form textarea {
-    resize: vertical;
-}
-
-/* Input focus effect */
-#rating-form input:focus,
-#rating-form textarea:focus {
-    outline: 2px solid #d994ad;
-    border-color: #d994ad;
-}
-
-/* =========================
-   FOOTER
-========================= */
-
-footer {
-    background-color: #f4dce4;
-    color: #80566a;
-    text-align: center;
-    padding: 18px;
-    margin-top: 40px;
-}
-
-/* =========================
-   MOBILE FRIENDLY
-========================= */
-
-@media screen and (max-width: 600px) {
-
-    header h1 {
-        font-size: 26px;
-    }
-
-    nav a {
-        display: block;
-        margin: 10px;
-    }
-
-    main {
-        padding: 12px;
-    }
-
-    #rating-form {
-        padding: 18px;
-    }
 }
